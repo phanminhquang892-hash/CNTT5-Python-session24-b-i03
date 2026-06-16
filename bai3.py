@@ -141,7 +141,7 @@ while True:
             new_value = int(input("Nhập tỷ giá mới cho 1 điểm: "))
             MemberCard.update_point_value(new_value)
         case "6":
-            print("Cảm ơn bạn đã sử dụng hệ thống thẻ thành viên Rikkei Coffee!")
+            print("bí bai!")
             break
         case _:
             print("Lựa chọn không hợp lệ, vui lòng nhập từ 1-6.")
